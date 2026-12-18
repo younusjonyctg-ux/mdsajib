@@ -1,0 +1,8 @@
+{
+  "name": "Sajib Motion Studio",
+  "description": "বাংলা ভাষায় স্বয়ংক্রিয় ২ডি মোশন গ্রাফিক্স ও অ্যানিমেটেড ভিডিও নির্মাণের স্টুডিও।",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
